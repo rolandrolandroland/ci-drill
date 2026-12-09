@@ -60,7 +60,7 @@ Then push, read the log, and write the prediction and what you saw in your learn
    - whether any test ran at all;
    - the exception;
    - the summary line and the exit code;
-   - whether the pip cache was hit this time, and why not.
+   - which cache key step 3 restored, and whether the post step saved a cache.
 5. Undo with `git revert` as in Break 1.
 
 ### Break 3: a test that needs an uncommitted data file
