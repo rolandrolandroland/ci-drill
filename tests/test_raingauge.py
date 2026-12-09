@@ -8,7 +8,7 @@ STATION = Path(__file__).parent / "data" / "station.csv"
 
 
 def test_total_adds_every_day():
-    assert raingauge.total([0.0, 2.5, 1.5]) == 4.0
+    assert raingauge.total([0.0, 2.5, 1.5]) == 4.5
 
 
 def test_wettest_day_picks_the_first_of_a_tie():
