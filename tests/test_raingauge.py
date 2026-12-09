@@ -15,6 +15,7 @@ def test_wettest_day_picks_the_first_of_a_tie():
     assert raingauge.wettest_day([0.0, 3.0, 3.0, 1.0]) == 1
 
 
+@pytest.mark.skipif(not STATION.exists(), reason="tests/data/station.csv not available")
 def test_load_reads_a_week_of_station_data():
     mm = raingauge.load(STATION)
     assert mm.shape == (7,)
